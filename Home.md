@@ -1,5 +1,6 @@
 Welcome to the garbage-test wiki!
 
--Dspring.profiles.active=security-basic
+vm: -Dspring.profiles.active=security-basic
 
-Authorization - Basic dHNhcmV2OnRzYXJldg==
+Authorization: - Basic dHNhcmV2OnRzYXJldg==
+Content-Type: application/json; charset=UTF-8
